@@ -1,0 +1,1 @@
+from .videojuego import Videojuego
